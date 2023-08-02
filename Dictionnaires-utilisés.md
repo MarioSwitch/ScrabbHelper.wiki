@@ -4,7 +4,7 @@ Par conséquent, les fichiers utilisés pour rechercher des mots ne sont **PAS**
 
 ## Sources
 
-* **Dictionnaire français :** https://github.com/Thecoolsim/French-Scrabble-ODS8 
-Le nom du dépôt indique "ODS 8" mais, après vérification, il ne s'agit **PAS** de l'ODS 8. En effet, ce dictionnaire contient 411 430 mots, contre 402 325 pour l'ODS 8. De ce fait, le dictionnaire est considéré comme non-officiel.
+* **ODS8 :** https://github.com/Thecoolsim/French-Scrabble-ODS8 
+La liste présente dans ce dépôt contient 411 430 mots au lieu de 402 325 puisqu'elle contient des mots de 16 lettres et plus. Ces mots supplémentaires ne sot pas présents dans l'ODS8 officiel, et ne sont donc pas dans la liste de l'application.
 
 * **Autres dictionnaires :** https://github.com/scrabblewords/scrabblewords
