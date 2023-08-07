@@ -5,6 +5,6 @@ Par conséquent, les fichiers utilisés pour rechercher des mots ne sont **PAS**
 ## Sources
 
 * **ODS8 :** https://github.com/Thecoolsim/French-Scrabble-ODS8 
-La liste présente dans ce dépôt contient 411 430 mots au lieu de 402 325 puisqu'elle contient des mots de 16 lettres et plus. Ces mots supplémentaires ne sot pas présents dans l'ODS8 officiel, et ne sont donc pas dans la liste de l'application.
+La liste présente dans ce dépôt contient 411 430 mots au lieu de 402 325 puisqu'elle contient des mots de 16 lettres et plus. Ces mots supplémentaires ne sont pas présents dans l'ODS8 officiel, et ne sont donc pas dans la liste de l'application.
 
 * **Autres dictionnaires :** https://github.com/scrabblewords/scrabblewords
