@@ -1,25 +1,23 @@
-_L'Officiel du jeu Scrabble_ et les autres éditeurs de dictionnaires de Scrabble ne proposent pas de fichiers comportant l'intégralité des mots jouables.
+> [!IMPORTANT]
+> **Éditions Larousse** (pour **L'Officiel du jeu Scrabble**), **Collins** (pour **Collins Scrabble Words**) et **NASPA** (pour **NASPA Word List**) ne fournissent pas de listes numériques libres comportant l'intégralité des mots jouables.
+>
+> Par conséquent, les [fichiers utilisés par l'application](https://github.com/MarioSwitch/ScrabbHelper/tree/master/app/src/main/assets) ne proviennent **PAS** de sources officielles !
 
-Par conséquent, les [fichiers utilisés](https://github.com/MarioSwitch/ScrabbHelper/tree/master/app/src/main/assets) pour rechercher des mots ne sont **PAS** des listes officielles !
-
-# Détails
-
+# Dictionnaires
 ## 🇫🇷 ODS (_Officiel du jeu Scrabble_)
-
 ### ODS9
+Dictionnaire basé sur l'ODS8, en ajoutant les nouveaux mots de cette version[<sup>[1]</sup>](#refs), et en retirant les mots supprimés[<sup>[2]</sup>](#refs).
 
-Basé sur l'ODS8 (version non-étendue), en ajoutant les nouveaux mots de cette version [1], et en retirant les mots présents dans la version 8, mais pas dans celle-ci [2].
+D'après la page Wikipédia (bien que la section concernée soit marquée comme contenant un travail inédit), cette 9ᵉ édition contient 407 128 entrées, ce qui est cohérent avec les fichiers récupérés : 402 325 (entrées de l'ODS8) + 4 868 (nouvelles entrées) - 65 (entrées à rayer) = 407 128.
 
-D'après la page Wikipédia [3] (même si marquée comme étant sans aucune source, et donc à prendre avec beaucoup de précautions), cette 9ᵉ édition contient 407 128 entrées, ce qui est cohérent avec les fichiers récupérés : 402 325 (entrées de l'ODS8) + 4 868 (nouvelles entrées) - 65 (entrées à rayer) = 407 128.
-
-Cependant, le mot "Zootechnicie" présent dans la liste des entrées à rayer, n'est déjà pas dans l'ODS8, et ne peut donc pas être retiré.
+Cependant, le mot "zootechnicie" présent dans la liste des entrées à rayer, n'est déjà pas dans l'ODS8, et ne peut donc pas être retiré.
 Par conséquent, l'ODS9 utilisé possède 407 129 entrées au lieu de 407 128.
 
-### ODS8 et ODS8 étendu
+### ODS8
 
-La liste présente dans ce dépôt [4] contient 411 430 mots au lieu de 402 325 (d'après la même page Wikipédia [3]) puisqu'elle contient des mots de 16 lettres et plus.
+La liste complète[<sup>[3]</sup>](#refs) contient 411 430 mots au lieu de 402 325 (d'après la même page Wikipédia), puisqu'elle contient des mots de 16 lettres et plus.
 
-La version "étendue" de l'ODS8 correspond au document entier (411 430 entrées), tandis que l'ODS8 classique (non étendu) contient effectivement 402 325 mots. Cette version est simplement une version modifiée de l'ODS8 étendu, dans laquelle tous les mots de 16 lettres et plus ont été retirés.
+En retirant ces mots (l'ODS8 ne contenant que des mots de 15 lettres et moins), la liste n'est alors plus composée que de 402 325 mots.
 
 ## 🇬🇧 CSW (_Collins Scrabble Words_)
 
@@ -45,15 +43,18 @@ La version 3.4.1 de ce logiciel (publiée le 11 mars 2024) utilise bien le dicti
 
 Liste provenant du même dépôt que le CSW19 [7].
 
+<a name="refs"></a>
 # Sources (liens externes)
-
-1. https://github.com/patquoi/RadStudio/blob/master/Duplicata/ods9/bin/Mots%20nouveaux.txt 
-2. https://github.com/patquoi/RadStudio/blob/master/Duplicata/ods9/bin/Mots%20retir%C3%A9s.txt 
-3. https://fr.wikipedia.org/w/index.php?title=L%27Officiel_du_jeu_Scrabble&oldid=215831975 
-4. https://github.com/Thecoolsim/French-Scrabble-ODS8 
+1. https://github.com/patquoi/RadStudio/blob/master/Duplicata/ods9/bin/Mots%20nouveaux.txt
+2. https://github.com/patquoi/RadStudio/blob/master/Duplicata/ods9/bin/Mots%20retir%C3%A9s.txt
+3. https://github.com/Thecoolsim/French-Scrabble-ODS8/blob/main/French%20ODS%20dictionary.txt
 5. https://gist.github.com/scrabblewords/6b7d99f608cd428efe2a21228c62a788
 6. https://en.wikipedia.org/w/index.php?title=Collins_Scrabble_Words&oldid=1215979096
 7. https://github.com/scrabblewords/scrabblewords/
 8. https://github.com/katielin019/zyzzyva/blob/main/zyzzyva_3.4.1.txt
 9. https://www.scrabbleplayers.org/w/NASPA_Zyzzyva:_The_Last_Word_in_Word_Study
 10. https://en.wikipedia.org/w/index.php?title=NASPA_Word_List&oldid=1227691810
+
+https://fr.wikipedia.org/wiki/L%27Officiel_du_jeu_Scrabble
+https://en.wikipedia.org/wiki/Collins_Scrabble_Words
+https://en.wikipedia.org/wiki/NASPA_Word_List
