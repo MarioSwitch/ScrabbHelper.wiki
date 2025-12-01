@@ -10,10 +10,12 @@ Dictionnaire basé sur l'ODS8, en ajoutant les nouveaux mots de cette version[<s
 
 D'après la page Wikipédia (bien que la section concernée soit marquée comme contenant un travail inédit), cette 9ᵉ édition contient 407 128 entrées, ce qui est cohérent avec les fichiers récupérés : 402 325 (entrées de l'ODS8) + 4 868 (nouvelles entrées) - 65 (entrées à rayer) = 407 128.
 
-Cependant, le mot « zootechnicie » présent dans la liste des entrées à rayer, n'est déjà pas dans l'ODS8, et ne peut donc pas être retiré.
+> Cependant, le mot « zootechnicie » présent dans la liste des entrées à rayer, n'est déjà pas dans l'ODS8, et ne peut donc pas être retiré.
 Par conséquent, l'ODS9 utilisé possède 407 129 entrées au lieu de 407 128.
 
-Toujours d'après Wikipédia, l'erreur se situerait dans les mots de 15 lettres, la page en comptabilisant 12 228 contre 12 229 pour ScrabbHelper.
+> Toujours d'après Wikipédia, l'erreur se situerait dans les mots de 15 lettres, la page en comptabilisant 12 228 contre 12 229 pour ScrabbHelper.
+
+*Problème corrigé depuis la version 1.3.0-beta1.*
 
 ### ODS8
 La liste complète[<sup>[3]</sup>](#refs) contient 411 430 mots au lieu de 402 325 (d'après la même page Wikipédia), puisqu'elle contient des mots de 16 lettres et plus.
